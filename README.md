@@ -258,7 +258,7 @@ Filled-in form, ready to submit
 
 Prediction result
 
-!\[result](docs/screenshot-result.png)
+!\[result](docs/screenshot-form-result.png)
 
 ## Known limitations / things I'd improve with more time
 
