@@ -46,8 +46,8 @@ here is in cleaning that up before a model can use it (see notebook section 2.3)
 ```
 house-price-project/
 ├── notebooks/
-│   ├── data/house\\\\\\\_prices.csv        # not committed, see "Get the dataset" below
-│   ├── house\\\\\\\_price\\\\\\\_model.ipynb
+│   ├── data/house_prices.csv        # not committed, see "Get the dataset" below
+│   ├── house_price_model.ipynb
 │   └── locations.json               # exported list of top locations (also copied to both apps)
 ├── backend/
 │   ├── app/
@@ -59,21 +59,27 @@ house-price-project/
 │   │   │   ├── preprocessing.py     # request -> one-row DataFrame
 │   │   │   └── inference.py         # load .pkl, run predict
 │   │   ├── locations.json
-│   │   └── utils/logging\\\\\\\_config.py
-│   ├── models/house\\\\\\\_price.pkl
-│   ├── tests/test\\\\\\\_prediction.py
+│   │   └── utils/logging_config.py
+│   ├── models/house_price.pkl
+│   ├── tests/test_prediction.py
 │   ├── requirements.txt
 │   ├── .env.example
 │   └── Dockerfile
-└── frontend/
-    ├── src/
-    │   ├── api/predictionClient.ts
-    │   ├── components/PredictionForm.tsx
-    │   ├── pages/HomePage.tsx | ResultPage.tsx | NotFoundPage.tsx
-    │   ├── types/prediction.ts
-    │   └── App.tsx
-    ├── public/locations.json
-    └── .env.example
+├── frontend/
+│   ├── src/
+│   │   ├── api/predictionClient.ts
+│   │   ├── components/PredictionForm.tsx
+│   │   ├── pages/HomePage.tsx | ResultPage.tsx | NotFoundPage.tsx
+│   │   ├── types/prediction.ts
+│   │   └── App.tsx
+│   ├── public/locations.json
+│   └── .env.example
+└── docs/
+    ├── screenshot-form-empty.png
+    ├── screenshot-form-validation.png
+    ├── screenshot-form-filled.png
+    └── screenshot-form-result.png
+      
 ```
 
 ## Get the dataset
