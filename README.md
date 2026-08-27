@@ -240,25 +240,25 @@ a lucky train/test split.
 
 Empty form
 
-!\[empty form](docs/screenshot-form-empty.png)
+![empty form](docs/screenshot-form-empty.png)
 
 
 
 Client-side validation catching bad input
 
-!\[validation errors](docs/screenshot-form-validation.png)
+![validation errors](docs/screenshot-form-validation.png)
 
 
 
 Filled-in form, ready to submit
 
-!\[filled form](docs/screenshot-form-filled.png)
+![filled form](docs/screenshot-form-filled.png)
 
 
 
 Prediction result
 
-!\[result](docs/screenshot-form-result.png)
+![result](docs/screenshot-form-result.png)
 
 ## Known limitations / things I'd improve with more time
 
